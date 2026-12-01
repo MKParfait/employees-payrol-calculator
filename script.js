@@ -25,3 +25,17 @@ function resetCalculator() {
             document.getElementById("res2").innerText=c*a*b;
 
         }
+
+        function resetCalculator() {
+    // Clear input fields
+    document.getElementById("employees").value = "";
+    document.getElementById("time").value = "";
+    document.getElementById("ammount").value = "";
+
+    // Reset calculated results
+    document.getElementById("res1").innerText = "0";
+    document.getElementById("res2").innerText = "0";
+
+    // Clear additional text
+    document.getElementById("addwords").innerText = "";
+}
