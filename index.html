@@ -3,27 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EMPLOYEES PAYROL CALCULATOR</title>
-    <!-- <link rel="stylesheet" href="style.css"> -->
+    <title>PAYROL</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>EMPLOYEES PAYROL CALCULATOR</h2>
-    <P>The Employees Payroll Calculator is a simple website designed to calculate employees' wages based on the number of hours worked and the payment rate per hour. It allows users to calculate the wage of one employee as well as the total wages for all employees. The website displays the calculated amounts in Rwandan Francs (FRW), making it easier and faster to estimate employee payments.</P>
-    <input type="number" id="employees" placeholder="Employees">
-    <input type="number" id="time" placeholder="Time(hr)">
-    <input type="number" id="ammount" placeholder="Ammount">
-    <!-- <input type="number" id="days" placeholder="N.0 of Days"> -->
-     <br>
-     <br>
-    <button onclick="calctip()">calculate:</button>
-    <p>Each employee's Wage: <span id="res1">0</span>FRW <span id="addwords"></span></p>
-    <button onclick="calctip2()">calculate:</button>
-    <button onclick="resetCalculator()">Reset</button>
+    <header>
+        <!-- Brand / Logo -->
+        <div class="brand">
+            <a href="index.html">
+                <img src="logo.png" alt="PAYROL Logo" width="32" height="32">
+                <span>PAYROL</span>
+            </a>
+        </div>
 
-    <p>All Employees' Wage: <span id="res2">0</span>FRW</p>
-    <script src="script.js">
+        <!-- Main Navigation Links -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#employees">Employees</a></li>
+                <li><a href="#payroll">Payroll</a></li>
+                <li><a href="#reports">Reports</a></li>
+                <li><a href="#settings">Settings</a></li>
+            </ul>
+        </nav>
 
+        <!-- Search Bar -->
+        <form role="search" action="#">
+            <input type="search" placeholder="Search employee..." aria-label="Search employee">
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- User Controls & Actions -->
+        <div class="header-actions">
+            <span>Currency: <strong>FRW</strong></span>
+            <button type="button" aria-label="Notifications">Notifications (0)</button>
+            <button type="button" onclick="window.print()">Print</button>
+            <a href="#profile">Admin Profile</a>
+            <a href="#logout">Log Out</a>
+        </div>
+    </header>
+
+    <main>
+        <h2>Employees</h2>
+        <input type="number" id="employees" placeholder="Employees">
+        <input type="number" id="time" placeholder="Time(hr)">
+        <input type="number" id="ammount" placeholder="Ammount">
+        <!-- <input type="number" id="days" placeholder="N.0 of Days"> -->
+        <br>
+        <br>
+        <button onclick="calctip()">calculate:</button>
+        <p>Each employee's Wage: <span id="res1">0</span>FRW <span id="addwords"></span></p>
+        <button onclick="calctip2()">calculate:</button>
+
+        <p>All Employees' Wage: <span id="res2">0</span>FRW</p>
+    </main>
+
+    <script>
+        function calctip(){
+            let a = Number(document.getElementById("employees").value);
+            let b = Number(document.getElementById("time").value);
+            let c = Number(document.getElementById("ammount").value);
+            let d = 1;
+            document.getElementById("res1").innerText=c*b*d;
+            // document.getElementById("addwords").innerText="(only if the employees works 24 hours in a day)";
+        }
+        function calctip2(){
+            let a = Number(document.getElementById("employees").value);
+            let b = Number(document.getElementById("time").value);
+            let c = Number(document.getElementById("ammount").value);
+            let d = 1;
+            document.getElementById("res2").innerText=c*a*b;
+        }
     </script>
-    
 </body>
 </html>
