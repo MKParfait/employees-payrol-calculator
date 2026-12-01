@@ -7,20 +7,58 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>Employees</h2>
-    <input type="number" id="employees" placeholder="Employees">
-    <input type="number" id="time" placeholder="Time(hr)">
-    <input type="number" id="ammount" placeholder="Ammount">
-    <!-- <input type="number" id="days" placeholder="N.0 of Days"> -->
-     <br>
-     <br>
-    <button onclick="calctip()">calculate:</button>
-    <p>Each employee's Wage: <span id="res1">0</span>FRW <span id="addwords"></span></p>
-    <button onclick="calctip2()">calculate:</button>
+    <header>
+        <!-- Brand / Logo -->
+        <div class="brand">
+            <a href="index.html">
+                <img src="logo.png" alt="PAYROL Logo" width="32" height="32">
+                <span>PAYROL</span>
+            </a>
+        </div>
 
-    <p>All Employees' Wage: <span id="res2">0</span>FRW</p>
+        <!-- Main Navigation Links -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#employees">Employees</a></li>
+                <li><a href="#payroll">Payroll</a></li>
+                <li><a href="#reports">Reports</a></li>
+                <li><a href="#settings">Settings</a></li>
+            </ul>
+        </nav>
+
+        <!-- Search Bar -->
+        <form role="search" action="#">
+            <input type="search" placeholder="Search employee..." aria-label="Search employee">
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- User Controls & Actions -->
+        <div class="header-actions">
+            <span>Currency: <strong>FRW</strong></span>
+            <button type="button" aria-label="Notifications">Notifications (0)</button>
+            <button type="button" onclick="window.print()">Print</button>
+            <a href="#profile">Admin Profile</a>
+            <a href="#logout">Log Out</a>
+        </div>
+    </header>
+
+    <main>
+        <h2>Employees</h2>
+        <input type="number" id="employees" placeholder="Employees">
+        <input type="number" id="time" placeholder="Time(hr)">
+        <input type="number" id="ammount" placeholder="Ammount">
+        <!-- <input type="number" id="days" placeholder="N.0 of Days"> -->
+        <br>
+        <br>
+        <button onclick="calctip()">calculate:</button>
+        <p>Each employee's Wage: <span id="res1">0</span>FRW <span id="addwords"></span></p>
+        <button onclick="calctip2()">calculate:</button>
+
+        <p>All Employees' Wage: <span id="res2">0</span>FRW</p>
+    </main>
+
     <script>
-
         function calctip(){
             let a = Number(document.getElementById("employees").value);
             let b = Number(document.getElementById("time").value);
@@ -35,9 +73,7 @@
             let c = Number(document.getElementById("ammount").value);
             let d = 1;
             document.getElementById("res2").innerText=c*a*b;
-
         }
     </script>
-    
 </body>
 </html>
