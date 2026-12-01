@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAYROL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Employees</h2>
+    <input type="number" id="employees" placeholder="Employees">
+    <input type="number" id="time" placeholder="Time(hr)">
+    <input type="number" id="ammount" placeholder="Ammount">
+    <!-- <input type="number" id="days" placeholder="N.0 of Days"> -->
+     <br>
+     <br>
+    <button onclick="calctip()">calculate:</button>
+    <p>Each employee's Wage: <span id="res1">0</span>FRW <span id="addwords"></span></p>
+    <button onclick="calctip2()">calculate:</button>
+
+    <p>All Employees' Wage: <span id="res2">0</span>FRW</p>
+    <script>
+
+        function calctip(){
+            let a = Number(document.getElementById("employees").value);
+            let b = Number(document.getElementById("time").value);
+            let c = Number(document.getElementById("ammount").value);
+            let d = 1;
+            document.getElementById("res1").innerText=c*b*d;
+            // document.getElementById("addwords").innerText="(only if the employees works 24 hours in a day)";
+        }
+        function calctip2(){
+            let a = Number(document.getElementById("employees").value);
+            let b = Number(document.getElementById("time").value);
+            let c = Number(document.getElementById("ammount").value);
+            let d = 1;
+            document.getElementById("res2").innerText=c*a*b;
+
+        }
+    </script>
+    
+</body>
+</html>
