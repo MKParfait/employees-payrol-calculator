@@ -1,14 +1,3 @@
-function resetCalculator() {
-    document.getElementById("employees").value = "";
-    document.getElementById("time").value = "";
-    document.getElementById("ammount").value = "";
-
-    document.getElementById("res1").innerText = "0";
-    document.getElementById("res2").innerText = "0";
-    document.getElementById("addwords").innerText = "";
-}
-
-
         function calctip(){
             let a = Number(document.getElementById("employees").value);
             let b = Number(document.getElementById("time").value);
