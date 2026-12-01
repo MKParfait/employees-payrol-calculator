@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMPLOYEES PAYROL CALCULATOR</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+    <h2>EMPLOYEES PAYROL CALCULATOR</h2>
+    <P>The Employees Payroll Calculator is a simple website designed to calculate employees' wages based on the number of hours worked and the payment rate per hour. It allows users to calculate the wage of one employee as well as the total wages for all employees. The website displays the calculated amounts in Rwandan Francs (FRW), making it easier and faster to estimate employee payments.</P>
+    <input type="number" id="employees" placeholder="Employees">
+    <input type="number" id="time" placeholder="Time(hr)">
+    <input type="number" id="ammount" placeholder="Ammount">
+    <!-- <input type="number" id="days" placeholder="N.0 of Days"> -->
+     <br>
+     <br>
+    <button onclick="calctip()">calculate:</button>
+    <p>Each employee's Wage: <span id="res1">0</span>FRW <span id="addwords"></span></p>
+    <button onclick="calctip2()">calculate:</button>
+    <button onclick="resetCalculator()">Reset</button>
+
+    <p>All Employees' Wage: <span id="res2">0</span>FRW</p>
+    <script src="script.js">
+
+    </script>
+    
+</body>
+</html>
