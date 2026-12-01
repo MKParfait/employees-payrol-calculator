@@ -273,3 +273,26 @@ footer nav a:hover {
     color: #718096;
 }
 
+
+/* Reset Button Styling */
+main button.reset-btn {
+    background-color: #dc2626;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+main button.reset-btn:hover {
+    background-color: #b91c1c;
+    transform: translateY(-2px);
+}
+
+main button.reset-btn:active {
+    transform: translateY(0);
+}
